@@ -4,6 +4,9 @@
 ![Model](https://img.shields.io/badge/Model-PaaS-purple)
  
 
+
+[Here is a video walkthrough of the lab](https://www.loom.com/share/78c0d1bf6a5c4fb4bc235486091323c3)
+
 I replaced the self managed database VM from [azure-two-tier-network](../azure-two-tier-network/README.md) with Azure SQL Database, a fully managed PaaS database. I stored the database credential in Azure Key Vault and gave the web server a managed identity, so it can fetch that credential at runtime without a password in code, in a config file, or on disk.
  
  
